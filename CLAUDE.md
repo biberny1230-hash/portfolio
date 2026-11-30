@@ -10,7 +10,7 @@ index.html              홈: Hero / Work 그리드 / About / Contact
 projects/readx.html     케이스 스터디 (완성본, 다른 케이스 스터디의 기준)
 projects/_template.html 새 케이스 스터디 템플릿
 data/projects.js        홈 Work 그리드 데이터 (window.PROJECTS)
-css/style.css           전체 스타일. 색·폰트·간격 토큰은 맨 위 :root
+css/style.css           전체 스타일. 색·폰트(Pretendard)·간격 토큰은 맨 위 :root
 js/main.js              헤더 스크롤, Work 그리드 렌더·필터, 스크롤 등장(.reveal)
 assets/projects/<slug>/ 프로젝트 이미지
 assets/og.jpg           공유 미리보기 이미지, assets/favicon.svg
