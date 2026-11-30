@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <!--
+    새 케이스 스터디 템플릿.
+    1) 이 파일을 projects/<slug>.html 로 복사
+    2) {{ }} 부분을 채우고, 필요 없는 섹션은 삭제 / 필요한 섹션은 복제
+    3) 이미지는 assets/projects/<slug>/ 에 넣기
+    4) data/projects.js 에 항목 추가 (href: "projects/<slug>.html", status: "published")
+    사용 가능한 블록 예시는 projects/readx.html 참고
+  -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{프로젝트명}} | [이름] Portfolio</title>
+  <meta name="description" content="{{한 줄 설명}}">
+  <meta property="og:title" content="{{프로젝트명}}">
+  <meta property="og:image" content="../assets/projects/{{slug}}/cover.jpg">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&family=Space+Grotesk:wght@500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="../" class="logo">[이름]<span>.</span></a>
+      <nav class="nav" aria-label="주 메뉴">
+        <a href="../#work" aria-current="page">Work</a>
+        <a href="../#about">About</a>
+        <a href="../#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- COVER -->
+    <section class="cs-hero">
+      <div class="cs-hero__text">
+        <div class="stack" style="gap:28px">
+          <span class="label label--accent">{{카테고리}}</span>
+          <h1 class="cs-hero__title">{{프로젝트명}}</h1>
+          <p class="cs-hero__tagline">{{태그라인}}</p>
+          <p class="cs-body" style="max-width:440px">{{프로젝트 소개 2~3문장}}</p>
+        </div>
+        <div class="cs-meta">
+          <div class="meta-item"><span class="label">Role</span><span class="meta-item__value">{{역할}}</span></div>
+          <div class="meta-item"><span class="label">Period</span><span class="meta-item__value">{{기간}}</span></div>
+          <div class="meta-item"><span class="label">Category</span><span class="meta-item__value">{{분야}}</span></div>
+          <div class="meta-item"><span class="label">Tools</span><span class="meta-item__value">{{툴}}</span></div>
+        </div>
+      </div>
+      <div class="cs-hero__media">
+        <img src="../assets/projects/{{slug}}/cover.jpg" alt="{{대표 이미지 설명}}">
+      </div>
+    </section>
+
+    <!-- SECTION: 텍스트 + 이미지 -->
+    <section class="cs-section">
+      <div class="container">
+        <div class="cs-section__label label"><span><b>01</b> — {{섹션명}}</span><span>{{프로젝트명}}</span></div>
+        <div class="cs-split cs-split--media reveal">
+          <figure class="shot" style="margin:0">
+            <img src="../assets/projects/{{slug}}/01.jpg" alt="{{이미지 설명}}" loading="lazy">
+          </figure>
+          <div class="stack">
+            <span class="label label--accent">{{소제목}}</span>
+            <h2 class="cs-h2">{{헤드라인}}</h2>
+            <p class="cs-body">{{본문}}</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION: 단계 이미지 그리드 (step-grid--2 또는 --3) -->
+    <section class="cs-section">
+      <div class="container">
+        <div class="cs-section__label label"><span><b>02</b> — {{섹션명}}</span><span>{{프로젝트명}}</span></div>
+        <div class="step-grid step-grid--3 reveal">
+          <figure class="step" style="margin:0">
+            <img src="../assets/projects/{{slug}}/02.jpg" alt="{{설명}}" loading="lazy">
+            <figcaption class="step__cap"><span class="step__num">01</span><span class="step__title">{{제목}}</span><span class="step__desc">{{설명}}</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="cs-section">
+      <div class="container cs-next">
+        <a href="../#work" class="btn">← 전체 프로젝트</a>
+        <a href="../#contact" class="btn">Contact →</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span class="label">© <span data-year>2026</span> [이름]</span>
+      <a href="../" class="label">Home</a>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>

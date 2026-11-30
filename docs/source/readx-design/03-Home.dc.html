@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>readx GUI — 홈 화면</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&amp;family=Space+Grotesk:wght@500;700&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#FF7A45}a:hover{color:#FFA27A}
+</style>
+</helmet>
+<div style="width: 1440px; height: 900px; box-sizing: border-box; padding: 64px 72px; background: #121110; color: #F3EFE9; font-family: 'Noto Sans KR', sans-serif; display: flex; flex-direction: column; gap: 36px; overflow: hidden">
+  <div style="display: flex; justify-content: space-between; align-items: baseline; font-family: 'Space Mono', monospace; font-size: 13px; letter-spacing: 0.12em; color: #8C857C">
+    <span><span style="color: #FF7A45">02</span> — GUI DESIGN</span>
+    <span>readx</span>
+  </div>
+  <div style="display: flex; gap: 48px; align-items: flex-start">
+    <img src="/_blob/606297528445d734a120646ae0d714c9" alt="readx 홈 화면: 트렌딩, 피처드 도서, 신규 도서, 최근 읽은 도서, 미디어 컨트롤 바" style="width: 920px; height: 595px; object-fit: cover; border-radius: 20px; display: block; flex-shrink: 0">
+    <div style="flex: 1; display: flex; flex-direction: column; gap: 22px; min-width: 0">
+      <div style="display: flex; flex-direction: column; gap: 12px">
+        <span style="font-family: 'Space Mono', monospace; font-size: 13px; letter-spacing: 0.12em; color: #FF7A45">HOME</span>
+        <h2 style="margin: 0; font-size: 32px; font-weight: 700; line-height: 1.3; letter-spacing: -0.02em">공간 속에 떠 있는<br>글래스 라이브러리</h2>
+        <p style="margin: 0; font-size: 15px; line-height: 1.75; color: #B3ACA3">FULL XR 환경을 고려해 반투명 글래스 패널 위에 캐릭터와 텍스트를 함께 배치했습니다. 배경 공간이 비쳐 보여 현실과 이야기 사이를 자연스럽게 오갑니다.</p>
+      </div>
+      <div style="display: flex; flex-direction: column; border-top: 1px solid #2E2B28">
+        <div style="display: flex; gap: 14px; padding: 14px 0; border-bottom: 1px solid #2E2B28">
+          <span style="font-family: 'Space Mono', monospace; font-size: 13px; color: #FF7A45; width: 22px; flex-shrink: 0">A</span>
+          <div style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 15px; font-weight: 700">Trending</span><span style="font-size: 13px; line-height: 1.6; color: #B3ACA3">리뷰순 인기 도서와 ‘밤 버전’, ‘어른이 된 어린왕자’ 같은 확장 에피소드</span></div>
+        </div>
+        <div style="display: flex; gap: 14px; padding: 14px 0; border-bottom: 1px solid #2E2B28">
+          <span style="font-family: 'Space Mono', monospace; font-size: 13px; color: #FF7A45; width: 22px; flex-shrink: 0">B</span>
+          <div style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 15px; font-weight: 700">Now Trending · 읽어보기</span><span style="font-size: 13px; line-height: 1.6; color: #B3ACA3">대표 도서를 큰 장면으로 보여주고 바로 몰입 독서로 진입</span></div>
+        </div>
+        <div style="display: flex; gap: 14px; padding: 14px 0; border-bottom: 1px solid #2E2B28">
+          <span style="font-family: 'Space Mono', monospace; font-size: 13px; color: #FF7A45; width: 22px; flex-shrink: 0">C</span>
+          <div style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 15px; font-weight: 700">New Released · 세계 고전 명작</span><span style="font-size: 13px; line-height: 1.6; color: #B3ACA3">어린왕자, 플랜더스의 개, 키다리 아저씨, 톰 소여의 모험</span></div>
+        </div>
+        <div style="display: flex; gap: 14px; padding: 14px 0; border-bottom: 1px solid #2E2B28">
+          <span style="font-family: 'Space Mono', monospace; font-size: 13px; color: #FF7A45; width: 22px; flex-shrink: 0">D</span>
+          <div style="display: flex; flex-direction: column; gap: 4px"><span style="font-size: 15px; font-weight: 700">미디어 컨트롤 바</span><span style="font-size: 13px; line-height: 1.6; color: #B3ACA3">재생·이동과 함께 시점, 시간(낮/밤), 날씨를 조절해 같은 장면을 다르게 경험</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":900}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>
