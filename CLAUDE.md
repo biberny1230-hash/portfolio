@@ -19,13 +19,15 @@ docs/source/            원본 디자인 자료(readx Claude Design 보드). 사
 
 ## 자주 하는 작업
 
+- **스크롤 등장 효과**: `.reveal` 클래스가 붙은 요소는 JS가 `.is-visible`를 붙이기 전까지 투명하다.
+  `js/main.js`에서 에러가 나면 Work 카드 등이 안 보이게 되므로, 수정 후 콘솔 에러를 꼭 확인한다.
 - **프로젝트 추가**: `projects/_template.html`을 `projects/<slug>.html`로 복사해 채우고,
   이미지는 `assets/projects/<slug>/`에, `data/projects.js`에 항목 추가(`status: "published"`, `href` 지정).
   → `/add-project` 명령 참고.
 - **카드만 노출/숨김**: `data/projects.js`의 `status` — `published`(링크) · `wip`(준비 중 배지, 링크 없음) · `hidden`(숨김).
 - **색/폰트 변경**: `css/style.css` `:root` 토큰만 고친다. 하드코딩된 색을 새로 넣지 않는다.
-- **이름·연락처**: `[이름]` 플레이스홀더는 `index.html`, `projects/*.html`의 `<title>`, 헤더 로고, 푸터에 있다.
-  연락처는 `index.html` `#contact`. 바꿀 땐 전체 검색(`grep -rn "\[이름\]"`)으로 한 번에.
+- **이름·연락처**: 이름(`Hyungsuk Lee`)은 `index.html`, `projects/*.html`의 `<title>`·meta, 헤더 로고, 푸터에 있다.
+  연락처는 `index.html` `#contact`. 이름을 바꿀 땐 `grep -rn "Hyungsuk Lee"`로 전부 찾아 한 번에.
 
 ## 규칙
 
@@ -45,7 +47,7 @@ python3 -m http.server 8000    # → http://localhost:8000
 
 ## 남은 TODO
 
-- `[이름]`, 자기소개(About), 연락처 링크 채우기
+- 자기소개(About), 연락처 링크 채우기
 - readx 커버의 `Role` 칸(역할·기여도)
 - 인뽀, 솔투미래연 케이스 스터디 작성 후 `status: "published"`로 변경
 - remo, BEYOND YES, 메치니코프, 해남 꿀고구마 그릭, 생성형 AI 라벨 연구 — 포트폴리오에 넣을지 결정 후 요약·썸네일 채우기 (현재 `hidden`)

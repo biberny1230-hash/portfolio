@@ -8,6 +8,9 @@
 (function () {
   "use strict";
 
+  // IntersectionObserver 인스턴스. Work 그리드 렌더가 먼저 쓰므로 맨 위에 선언해야 함.
+  let io = null;
+
   // 1) Header border on scroll
   const header = document.querySelector(".site-header");
   if (header) {
@@ -72,8 +75,7 @@
     render("All");
   }
 
-  // 3) Reveal on scroll
-  let io = null;
+  // 3) Reveal on scroll (observeReveals는 함수 선언이라 위에서 호출 가능)
   function observeReveals(root) {
     const els = (root || document).querySelectorAll(".reveal:not(.is-visible)");
     if (!("IntersectionObserver" in window)) {
